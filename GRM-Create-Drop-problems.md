@@ -27,3 +27,5 @@ raise WebFault(p, faultroot)
 WebFault: Server raised fault: 'java.lang.ArrayIndexOutOfBoundsException: 0'
 2017-01-16 15:53:01 ERROR [Line: 219] -- Preparing translation drop failed!
 解决办法：查看WS上的配置（如1）
+
+4. 乱码占的字节比普通字符多
